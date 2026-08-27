@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Videojuegos Favoritos</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #12121c;
+      color: #eaeaea;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #1f1f2e;
+      color: #fff;
+      padding: 3rem 1rem;
+      text-align: center;
+      border-bottom: 3px solid #7b2ff7;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+      color: #a78bfa;
+    }
+
+    header p {
+      max-width: 600px;
+      margin: 0 auto;
+      color: #b9b9c9;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .juegos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .juego-card {
+      background-color: #1c1c2b;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+      border: 1px solid #2e2e42;
+    }
+
+    .juego-card img {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      background-color: #2a2a3d;
+    }
+
+    .juego-info {
+      padding: 1rem 1.25rem;
+    }
+
+    .juego-info h2 {
+      color: #a78bfa;
+      margin-bottom: 0.5rem;
+      font-size: 1.15rem;
+    }
+
+    .juego-info p {
+      font-size: 0.9rem;
+      color: #c7c7d6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: #8888a0;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Videojuegos Favoritos</h1>
+    <p>Los juegos a los que más le meto tiempo.</p>
+  </header>
+
+  <main>
+    <div class="juegos-grid">
+
+      <div class="juego-card">
+        <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/2440510/header.jpg" alt="Forza Motorsport">
+        <div class="juego-info">
+          <h2>Forza Motorsport</h2>
+          <p>Simulador de carreras con más de 500 autos reales y físicas de conducción muy detalladas. Ideal para quienes buscan realismo en pista.</p>
+        </div>
+      </div>
+
+      <div class="juego-card">
+        <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/284160/header.jpg" alt="BeamNG.drive">
+        <div class="juego-info">
+          <h2>BeamNG.drive</h2>
+          <p>Simulador vehicular con física de cuerpo blando, capaz de recrear daños y comportamientos realistas en los autos. Permite crear casi cualquier escenario de conducción.</p>
+        </div>
+      </div>
+
+      <div class="juego-card">
+        <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1465360/header.jpg" alt="SnowRunner">
+        <div class="juego-info">
+          <h2>SnowRunner</h2>
+          <p>Simulador de conducción todoterreno donde manejas camiones potentes por entornos extremos: barro, nieve y ríos. Requiere estrategia además de habilidad al volante.</p>
+        </div>
+      </div>
+
+      <div class="juego-card">
+        <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1962663/header.jpg" alt="Call of Duty: Warzone">
+        <div class="juego-info">
+          <h2>Call of Duty: Warzone</h2>
+          <p>Battle royale gratuito de Call of Duty. Combate multijugador masivo con distintos modos como Resurgence y Battle Royale clásico.</p>
+        </div>
+      </div>
+
+      <div class="juego-card">
+        <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1790600/header.jpg" alt="Dragon Ball: Sparking! Zero">
+        <div class="juego-info">
+          <h2>Dragon Ball: Sparking! Zero</h2>
+          <p>Juego de pelea que retoma el estilo de la saga Budokai Tenkaichi con más de 180 personajes de Dragon Ball Z, Super y GT, cada uno con sus propias transformaciones y técnicas.</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Rafael Barragán</p>
+  </footer>
+
+</body>
+</html>
